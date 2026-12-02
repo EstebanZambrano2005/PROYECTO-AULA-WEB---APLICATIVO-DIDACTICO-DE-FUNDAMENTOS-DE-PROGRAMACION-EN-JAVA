@@ -129,5 +129,8 @@ Pruebas automatizadas en `PracticaServiceTest.java`, `ContenidoServiceTest.java`
 
 ## Autores
 >
-> - Kevin GarcésIT).
-_(Completar con la fuente/licencia de la imagen.)_
+> - Kevin Garcés
+> - Cristian Gómez
+> - Esteban Zambrano
+> - Erick Cordonez
+> 
