@@ -134,7 +134,7 @@ Pruebas automatizadas en `PracticaServiceTest.java`, `ContenidoServiceTest.java`
 > - Esteban Zambrano
 > - Erick Cordonez
 > 
-## Preguntas de la defensa
+## Preguntas
 
 ### Kevin Garcés
 1. **Teórica:** ¿Qué es la arquitectura MVC y para qué sirve?
