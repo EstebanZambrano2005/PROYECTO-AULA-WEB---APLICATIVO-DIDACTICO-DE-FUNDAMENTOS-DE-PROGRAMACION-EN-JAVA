@@ -134,3 +134,22 @@ Pruebas automatizadas en `PracticaServiceTest.java`, `ContenidoServiceTest.java`
 > - Esteban Zambrano
 > - Erick Cordonez
 > 
+## Preguntas de la defensa
+
+### Kevin Garcés
+1. **Teórica:** ¿Qué es la arquitectura MVC y para qué sirve?
+2. **Práctica:** ¿Qué pasa cuando escribo un número en una práctica y pulso "Probar con Java"?
+
+### Esteban Zambrano
+1. **Teórica:** ¿Cuál es la diferencia entre `for` y `while`?
+2. **Práctica:** En la práctica "Suma (for)", ¿cuál es el contador y cuál el acumulador?
+
+### Cristian Gómez
+1. **Teórica:** ¿Qué es validar datos y por qué es importante?
+2. **Práctica:** En la práctica de Selección, ¿qué pasa si dejo el campo vacío, escribo "abc" o pongo 121?
+
+### Erick Cordonez
+1. **Teórica:** ¿Qué es un caso de prueba normal, límite e inválido?
+2. **Práctica:** ¿Cómo calcula la página la nota de una evaluación?
+
+---
